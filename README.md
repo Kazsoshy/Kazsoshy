@@ -1,57 +1,65 @@
 
 <div align="center">
 
-# KAZS0SHY.exe
+# K A Z S O S H Y
 
-### `Aspiring Developer | Creative Thinker | Lifelong Learner`
+**カズソシ — Developer in progress.**
 
-*Building things, breaking things, and figuring out why they work.*
+*Creating, experimenting, and finding beauty in the process.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kazsoshy-181717?style=for-the-badge&logo=github)](https://github.com/Kazsoshy)
+⌜ Always learning. Always building. ⌟
+
+[GitHub](https://github.com/Kazsoshy) · [Projects](https://github.com/Kazsoshy?tab=repositories)
 
 </div>
 
 ---
 
-### `$ whoami`
+### 01 — About me
 
-Hey! I'm **Kazsoshy** — an aspiring developer who enjoys
-turning ideas into functional projects.
+こんにちは! I'm **Kazsoshy**.
 
-I spend my time experimenting with code, exploring new
-technologies, and occasionally wondering why something
-worked five minutes ago but doesn't work now.
+An aspiring developer with an interest in technology, creative problem-solving, and building things from scratch.
 
-### `$ current_objectives`
+I enjoy exploring new ideas, experimenting with code, and turning random thoughts into something functional.
 
-- Building projects that solve actual problems.
-- Exploring web and mobile development.
-- Improving my programming and problem-solving skills.
+> "A little progress each day adds up to big results."
+
+### 02 — Currently
+
 - Learning something new every day.
+- Developing projects that have a purpose.
+- Exploring web and mobile development.
+- Improving one line of code at a time.
 
-### `$ tech_stack`
-
-**Languages & Development**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-### `$ featured_projects`
-
-- **CORVEX** — A company management system.
-- **Rizumu** — An offline music player for Android.
-
-### `$ github_stats`
+### 03 — Tools & Technologies
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kazsoshy&show_icons=true&theme=tokyonight&hide_border=true)
+![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Java](https://img.shields.io/badge/Java-333333?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![Kotlin](https://img.shields.io/badge/Kotlin-333333?style=flat-square&logo=kotlin&logoColor=7F52FF)
+![HTML5](https://img.shields.io/badge/HTML5-333333?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-333333?style=flat-square&logo=css3&logoColor=1572B6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-333333?style=flat-square&logo=postgresql&logoColor=4169E1)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kazsoshy&layout=compact&theme=tokyonight&hide_border=true)
+</div>
+
+### 04 — Selected Works
+
+**CORVEX**  
+A company management system built around business operations and data management.
+
+**Rizumu**  
+An offline Android music player focused on personal music libraries and customization.
+
+### 05 — GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kazsoshy&show_icons=true&hide_border=true&bg_color=00000000&title_color=333333&text_color=777777&icon_color=8A9A83)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kazsoshy&layout=compact&hide_border=true&bg_color=00000000&title_color=333333&text_color=777777)
 
 </div>
 
@@ -59,8 +67,10 @@ worked five minutes ago but doesn't work now.
 
 <div align="center">
 
-`while(alive) { learn(); build(); repeat(); }`
+**余白 — Y O H A K U**
 
-**Thanks for stopping by. Stay curious.**
+*Finding meaning in the spaces between things.*
+
+Thanks for visiting.
 
 </div>
